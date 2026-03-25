@@ -1,0 +1,19 @@
+# Environnement virtuel
+venv/
+
+# Logs dbt
+logs/
+
+# Cache dbt
+dbt_modules/
+dbt_packages/
+__pycache__/
+
+# Fichiers Python
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Config locale dbt (IMPORTANT)
+~/.dbt/
